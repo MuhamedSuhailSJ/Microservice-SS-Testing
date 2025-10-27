@@ -1,0 +1,7 @@
+{
+  "extends": "ts-config-single-spa",
+  "files": ["src/shell-mfe-root-config.ts"],
+  "compilerOptions": {},
+  "include": ["src/**/*"],
+  "exclude": ["src/**/*.test*"]
+}
